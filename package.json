@@ -1,0 +1,26 @@
+{
+  "name": "learn-proj",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "AZ",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lint": "./node_modules/.bin/eslint .",
+    "lint:fix": "./node_modules/.bin/eslint . --fix"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "eslint": "^9.7.0",
+    "eslint-js": "github:eslint/js",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.14.0",
+    "typescript-eslint": "^8.73.0"
+  },
+  "engines": {
+    "node": "22.14.0"
+  }
+}
